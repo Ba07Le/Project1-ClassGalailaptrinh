@@ -1,3 +1,4 @@
+/* Chung */
 * {
   box-sizing: border-box;
 }
@@ -8,4 +9,86 @@ html {
 
 body {
   font-size: 1.6rem;
+  font-family: "Poppins", sans-serif;
+  height: 1500px;
 }
+
+a {
+  text-decoration: none;
+}
+
+.main-content {
+  width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: calc(100% - 48px);
+}
+
+.btn {
+  display: inline-block;
+  padding: 0 20px;
+  min-width: 118px;
+  line-height: 50px;
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: white;
+  text-align: center;
+  background: #171100;
+  border-radius: 24.5px;
+}
+/* Chung */
+
+/* Header Edits */
+
+.header.fixed {
+  background: rgb(245, 249, 225);
+  position: sticky;
+  top: -28px;
+}
+.header .body {
+  display: flex;
+  align-items: center;
+  padding: 30px 0px 8px;
+}
+.logo {
+  width: 90px;
+  object-fit: cover;
+}
+.nav ul {
+  display: flex;
+}
+.nav {
+  margin-left: auto;
+}
+
+.nav a {
+  position: relative;
+  color: #5f5b53;
+  font-size: 1.6rem;
+  padding: 10px 20px;
+}
+.nav li.active a,
+.nav a:hover {
+  color: black;
+  font-weight: 600;
+}
+.nav li.active a::after {
+  position: absolute;
+  left: 21px;
+  bottom: 6px;
+  display: block;
+  content: "";
+  width: 12px;
+  height: 2px;
+  border-radius: 1px;
+  background: #171100;
+}
+
+.header .btnsignup {
+  min-width: 144px;
+}
+
+.header .action {
+  margin-left: 49px;
+}
+/* Header Edits */
