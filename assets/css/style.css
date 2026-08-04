@@ -3,6 +3,11 @@
   box-sizing: border-box;
 }
 
+:root {
+  --font-heading: "Sen", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+}
+
 html {
   font-size: 62.5%;
 }
@@ -34,21 +39,24 @@ a {
   color: white;
   text-align: center;
   background: #171100;
-  border-radius: 24.5px;
+  border-radius: 999px;
 }
-/* Chung */
+
+.btn:hover {
+  opacity: 0.9;
+}
 
 /* Header Edits */
 
 .header.fixed {
   background: rgb(245, 249, 225);
   position: sticky;
-  top: -28px;
+  top: 0px;
 }
 .header .body {
   display: flex;
   align-items: center;
-  padding: 30px 0px 8px;
+  padding: 10px 0px 5px;
 }
 .logo {
   width: 90px;
@@ -67,28 +75,100 @@ a {
   font-size: 1.6rem;
   padding: 10px 20px;
 }
-.nav li.active a,
+
 .nav a:hover {
   color: black;
   font-weight: 600;
 }
-.nav li.active a::after {
-  position: absolute;
-  left: 21px;
-  bottom: 6px;
-  display: block;
-  content: "";
-  width: 12px;
-  height: 2px;
-  border-radius: 1px;
-  background: #171100;
-}
 
-.header .btnsignup {
+.header .btn-signup {
   min-width: 144px;
 }
 
 .header .action {
   margin-left: 49px;
 }
-/* Header Edits */
+
+/* Hero Edits */
+
+.hero {
+  padding: 36px;
+  background-color: rgb(118, 86, 64);
+  color: white;
+}
+
+.hero .body {
+  display: flex;
+}
+.hero .media-block {
+  width: 48%;
+}
+/* HeroLeft */
+.hero .media-block .imghero {
+  width: 340;
+  height: 555px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+/* HeroRight */
+.hero .content-block {
+  width: 52%;
+  padding-left: 20px;
+  padding-top: 60px;
+}
+
+.hero .heading {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 4.5rem;
+  line-height: 1.17;
+  letter-spacing: -2%;
+  color: white;
+}
+
+.hero .motahero {
+  color: white;
+  font-size: 1.8rem;
+  line-height: 1.67;
+  margin-top: 20px;
+}
+.hero .atn-group {
+  margin-top: 28px;
+}
+.hero .atn-group .hero-explore {
+  min-width: 144px;
+  line-height: 50px;
+}
+
+.hero .watch-video {
+  min-width: 144px;
+  line-height: 45px;
+  font-size: 1.6rem;
+  font-family: var(--font-poppins);
+  border-radius: 999px;
+  border: 1px solid white;
+  margin-left: 10px;
+}
+.hero .watch-video:hover {
+  opacity: 0.9;
+}
+
+.hero .thongke {
+  margin-top: 30px;
+}
+.hero .congdong {
+  margin-top: 58px;
+}
+
+.hero .thongke strong {
+  margin-right: 10px;
+  color: white;
+  font-family: var(--font-heading);
+  font-size: 4.4rem;
+  line-height: 1.23rem;
+  font-weight: 700;
+}
+
+.hero .thongke strong:nth-child(2) {
+  margin-left: 30px;
+}
