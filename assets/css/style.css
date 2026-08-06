@@ -16,6 +16,7 @@ body {
   font-size: 1.6rem;
   font-family: "Poppins", sans-serif;
   height: 1500px;
+  background-color: rgb(245, 249, 225);
 }
 
 a {
@@ -280,4 +281,78 @@ a {
 .outstanding .outstanding-list .foot .btn-chitiet {
   border: 1px solid #171100;
   font-family: var(--font-poppins);
+}
+
+/* Feedback */
+
+.feedback {
+  background-color: rgb(118, 86, 64);
+  margin-top: 120px;
+  padding: 96px 0;
+  color: white;
+}
+
+.feedback-item {
+  display: flex;
+}
+
+/* fbitem trái */
+.feedback-item .avatar {
+  width: 72px;
+  height: 72px;
+  top: 2041px;
+  left: 135px;
+  object-fit: cover;
+  opacity: 1;
+  border-radius: 50%;
+  border: 1px solid #171100;
+}
+
+.feedback-item .info .member-name {
+  margin-top: 18px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 2.4rem;
+  line-height: 1.43;
+  letter-spacing: 0%;
+}
+
+.feedback-item .info .member-title {
+  margin-top: 8px;
+  font-size: 1.4rem;
+  line-height: 1.7;
+  letter-spacing: 0%;
+}
+
+.feedback-item .dots {
+  gap: 6px;
+  display: flex;
+  margin-top: 20px;
+}
+
+.feedback-item .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #333230;
+  cursor: pointer;
+}
+
+/* fbitem phải */
+
+.feedback-item .content {
+  width: 66%;
+  margin-left: auto;
+}
+
+blockquote .feedback-text {
+  font-style: italic;
+  font-size: 2.6rem;
+  line-height: 1.6;
+  letter-spacing: 0%;
+}
+
+.feedback-item .dot.active {
+  background-color: #060606;
+  cursor: default;
 }
